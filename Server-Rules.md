@@ -12,10 +12,10 @@
 6. Steam names must also be appropriate, not containing any hate speech or racial slurs of any kind.
 
 # Player Rules
-1. Suicide and Terrorism and ERP are not allowed.
+1. Suicide, Terrorism and ERP are not allowed.
 2. Maintain a level of respect while roleplaying, we don't want to limit your character's scenarios but refrain from using racism, sexism, homophobic, or otherwise bigoted comments in your roleplay.
-3. Trading real life money in exchange for in game items/currency is prohibited.
-    * The staff team reserves the right to revert any in game exchange of money or items that is determined to imbalance the economy.
+3. Trading real-life money in exchange for in-game items/currency is prohibited.
+    * The staff team reserves the right to revert any in-game exchange of money or items that is determined to imbalance the economy.
 4. Scamming is prohibited
 
 ## RDM - Random Deathmatch
@@ -29,9 +29,9 @@ This is defined as using a vehicle as a weapon against another player or player 
 
 ## GTA Driving
 Driving in an unrealistic manner is not tolerated, as you are expected to value your life and your property, specific examples include:
-* Driving a supercar up a mountain or off road.
+* Driving a supercar up a mountain or off-road.
 * Launching your car into the ocean to avoid being captured by pursuers, no matter whether that be Law Enforcement or other players chasing you. 
-* Skill based jumps make for fun chases and we all enjoy them, but utilizing them multiple times in a single interaction is repetitive and unrealistic due to the damage it would do to your car, be smart about it, we all want to have fun.
+* Skill-based jumps make for fun chases and we all enjoy them, but utilizing them multiple times in a single interaction is repetitive and unrealistic due to the damage it would do to your car, be smart about it, we all want to have fun.
 
 ## Powergaming
 Defined as abusing game mechanics in an attempt to "win" a roleplay interaction, is not tolerated, a few examples include:
@@ -92,13 +92,13 @@ Breaking character at any point in a roleplay scenario is prohibited
 * Bringing up staff punishment in the city is mentioning OOC situations and is prohibited.
 
 # Character Rules
-1. Don’t create new characters with the sole intent to transfer your starter cash or possessions to another one of your character’s. This is considered Powergaming and is prohibited.
+1. Don’t create new characters with the sole intent to transfer your starter cash or possessions to another one of your characters. This is considered Powergaming and is prohibited.
 2. Your characters don’t know each other or any information they learn in their interactions. They are not your “cousins”. They are completely separate lives and should be treated as such. 
 3. Your characters should be fully separate. Ex. you may not have 2 characters in the same circle (gang, LEO department, etc)
 4. Serial killer and hitman RP must be completely RP’ed out and should be cleared with admins prior to starting that path.
 5. In-character trash-talk is allowed, but should not be abused. Keep your interactions realistic.
     * Trash-talking must remain IN character. Venturing OOC to talk shit is prohibited.
-    * Trash talk must also follow all rules in regards to racism, homophobia, etc.
+    * Trash talk must also follow all rules in regard to racism, homophobia, etc.
 
 
 ### Staff Discretion
