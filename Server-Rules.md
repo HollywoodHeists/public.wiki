@@ -103,3 +103,13 @@ Breaking character at any point in a roleplay scenario is prohibited
 
 ### Staff Discretion
 The Staff team maintains discretion for any punishment regarding a rule violation, and just because "X got this punishment for the same thing why did I get punished this way" is not tolerated.
+
+## Discord Rules
+1. Don't @ any of the staff roles to bring attention to any one issue. Utilize the Github, /report in city, or a report a player ticket in the Discord. Try to be as detailed as possible in your posts so that they can be properly addressed. All report a player tickets must include a clip with working audio. 
+2. No blank nicknames or inappropriate names.
+3. Don't excessively @ other players to get their attention. 
+4. Don't DM other players without explicit consent to do so. 
+5. Don't spam bot commands. 
+6. Keep your discussions relevant to the channel you are in. Ex. don't use general chat to request general support.
+7. You may not advertise in any way.
+8. Do not spam gifs, emojis, or embed links. 
