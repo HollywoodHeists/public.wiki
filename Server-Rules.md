@@ -69,8 +69,8 @@ Your character must behave in such a way that they value their safety and life, 
 * Ignoring threat to your life while you are defenseless against the threat.
 
 ## NLR - New Life Rule
-Do not return to the scene of your death within 20 minutes or while the scene is still active
-    * If your character is fatally wounded, you may not remember any of the events leading up or related to your death.
+Do not return to the scene of your incapacitation within 20 minutes or while the scene is still active
+    * If your character is critically wounded and you choose to wake up at the hospital, you may not remember any of the events leading up or related to your incapacitation.
 
 ## ROS - Robbing on Sight
 Robbing on sight is prohibited, meaning you can't just go around robbing every person you see, conditions and locations should be realistic for doing so.
